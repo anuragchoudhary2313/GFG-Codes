@@ -158,7 +158,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🙏 Acknowledgments
 
 - [GeeksforGeeks](https://www.geeksforgeeks.org/) for the amazing problem set
-- [GfG To GitHub](https://github.com/) - Tool used to sync solutions
+- [GfG To GitHub](https://github.com/AtharvaNanavate/GfG-To-GitHub) - Tool used to sync solutions
 
 ---
 
