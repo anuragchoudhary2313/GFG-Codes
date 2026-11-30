@@ -2,9 +2,10 @@ class Solution {
   public:
     int factorial(int n) {
         // code here
-        if(n==0 || n == 1 ){
-            return 1;
+        int count=1;
+        for(int i=1; i<=n; i++){
+            count = count*i;
         }
-        return n *  factorial(n-1);
+        return count;
     }
 };
